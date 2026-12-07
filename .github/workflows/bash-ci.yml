@@ -1,5 +1,8 @@
-
-
+name: Bash CI
+on:
+  push:
+    branches: [main]
+    paths: [hello.sh]
 jobs:
   ci-bash:
     runs-on: ubuntu-latest
