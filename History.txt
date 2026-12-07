@@ -1,0 +1,703 @@
+    1  $ echo "CA REPEAT" > q1.txt
+    2  cat q1.txt
+    3  ls pearse
+    4  ls*mac
+    5  ls *mac
+    6  ls ????
+    7  ls ?[pm]?
+    8  nano q4.sh
+    9  chmod +x q4.sh
+   10  nano q4.sh
+   11  chmod +x q4.sh
+   12  ./q4.sh pearse 2024 1966
+   13  ./q4.sh Pearse 2024 1966
+   14  ls -l q4.sh
+   15  chmod +x q4.sh
+   16  ./q4.sh Pearse 2024 1966
+   17  bash q4.sh Pearse 2024 1966
+   18  nano q4.sh
+   19  chmod +x q4.sh
+   20  ./q4.sh Pearse 2024 1966
+   21  nano q5.sh
+   22  chmod +x q5.sh
+   23  ./q5.sh
+   24  nano q5.sh
+   25  nano q7.sh
+   26  bash q7.sh aaaa bbbb
+   27  nano q7.sh
+   28  nano q7.sh aaaa bbbb
+   29  bash q7.sh aaaa bbbb
+   30  nano q7.sh
+   31  bash q7.sh aaaa bbbb
+   32  nano q8.txt
+   33  awk -F,'{print $2 , $1}'q8.txt
+   34  Awk -F, '{print $2,$1}' q8.txt
+   35  2 1
+   36  2 1                                                                               
+   37  nano q4.sh
+   38  mkdir -p devops/week1
+   39  mkdir -p devops/week1 
+   40  cd devops/week1
+   41  pwd
+   42  echo 'echo "Hello devops week1"' > hellow.sh
+   43  cat hellow.sh
+   44  bash hellow.sh
+   45  git init
+   46  git add hellow.sh
+   47  git commit -m "First version of hellow script"
+   48  git config --global user.email "a00046034@mytudublin.ie"
+   49  git config --global user.name "Alexia Katambay"
+   50  git commit -m "First version of hellow script"
+   51  git branch -M main
+   52  git remote add origin https://github.com/a00046034-eng/devopsweek1.git
+   53  git push -u origin main
+   54  echo 'echo "Hello DEVOPS week1"' > hellow.sh
+   55  bash hellow.sh
+   56  git add hellow.sh
+   57  git commit -m "Updated hellow message"
+   58  git push
+   59  git log --oneline
+   60  cd ~/devops/week1
+   61  ls
+   62  ssh-keygen -t ed25519 -C "a00046034@mytudublin.ie"
+   63  cat ~/.ssh/id_ed25519.pub
+   64  ssh -T git@github.com
+   65  git remote set-url origin git@github.com:a00046034-eng/devopsweek1.git
+   66  git remote -v
+   67  git push
+   68  cd ~/devops
+   69  mkdir week2
+   70  cd week2
+   71  pwd
+   72  git clone git@github.com:a00046034-eng/devopsweek1.git
+   73  cd devopsweek1
+   74  ls
+   75  echo 'echo "Hello DEVOPS week2"' > hellow.sh
+   76  bash hellow.sh
+   77  git add hellow.sh
+   78  git commit -m "Third version - Hello DEVOPS week2"
+   79  git push
+   80  git tag -a v1.0 -m "Week 2 version"
+   81  git push origin v1.0
+   82  git tag
+   83  git log --oneline --decorate
+   84  git checkout -b week2branch
+   85  git branch
+   86  echo 'echo "Hello DEVOPS week2 branch"' > hellow.sh
+   87  bash hellow.sh
+   88  git add hellow.sh
+   89  git commit -m "Update hellow on week2 branch"
+   90  git push -u origin week2branch
+   91  git checkout main
+   92  git merge week2branch
+   93  git push origin main
+   94  git log --oneline --decorate --all --graph
+   95  git tag -a ver1 84962b2 -m "Version 1"
+   96  git tag -a ver2 da0a367 -m "Version 2"
+   97  git tag -a ver3 be2be27 -m "Version 3"
+   98  git push origin ver1 ver2 ver3
+   99  git tag
+  100  cd ~/devops
+  101  mkdir week2Tag
+  102  cd week2Tag
+  103  git clone git@github.com:a00046034-eng/devopsweek1.git .
+  104  git fetch --tags
+  105  git tag
+  106  git checkout -b tag-test ver1
+  107  git branch
+  108  echo 'echo "Hello devops week1 tag test"' > hello.sh
+  109  bash hello.sh
+  110  git add hello.sh
+  111  git commit -m "tag test"
+  112  git push -u origin tag-test
+  113  cd ~/devops/week2/devopsweek1
+  114  git branch
+  115  git push origin --delete week2branch
+  116  git branch -a
+  117  git branch -D week2branch
+  118  git branch
+  119  git fetch --all
+  120  git branch -r
+  121  git checkout main
+  122  git pull
+  123  git checkout main
+  124  git pull
+  125  git checkout -b CR101
+  126  git branch
+  127  echo 'echo "This is cr101"' > cr101.sh
+  128  bash cr101.sh
+  129  git add cr101.sh
+  130  git commit -m "Add CR101 file"
+  131  git push -u origin CR101
+  132  git checkout main
+  133  git checkout -b CR102
+  134  git branch
+  135  echo 'echo "This is cr102"' > cr102.sh
+  136  bash cr102.sh
+  137  git add cr102.sh
+  138  git commit -m "Add CR102 file"
+  139  git push -u origin CR102
+  140  git checkout main
+  141  git pull
+  142  git push origin main
+  143  git log --oneline --all --decorate -5
+  144  git merge CR102
+  145  git status
+  146  4edd238 (HEAD -> main, origin/main, origin/HEAD) Merge pull request #1 from a00046034-eng/CR101
+  147  git push origin main
+  148  git branch -d CR102
+  149  git push origin --delete CR102
+  150  git branch -r
+  151  git fetch --prune
+  152  git branch -r
+  153  ssh-keygen -t ed25519 -C "alexiakatambay12-cell"
+  154  cat ~/.ssh/id_ed25519_alexia2.pub
+  155  ssh -T -i ~/.ssh/id_ed25519_alexia2 git@github.com
+  156  git config core.sshCommand "ssh -i ~/.ssh/id_ed25519_alexia2 -o IdentitiesOnly=yes"
+  157  git checkout main
+  158  git pull
+  159  git checkout -b CR103
+  160  echo 'echo "CR103 pushed by alexiakatambay12-cell"' > cr103.sh
+  161  bash cr103.sh
+  162  git add cr103.sh
+  163  git commit -m "Add CR103 file"
+  164  git push -u origin CR103
+  165  git checkout main
+  166  git pull
+  167  echo 'echo "CR104 pushed by alexiakatambay12-cell"' >> hello.sh
+  168  cat hello.sh
+  169  git add hello.sh
+  170  git commit -m "Add CR104 update"
+  171  git push origin main
+  172  git config user.name "alexiakatambay12-cell"
+  173  git config user.email
+  174  git config user.email "alexiakatambay12@gmail.com"
+  175  git config user.name
+  176  git config user.email
+  177  git commit --amend --reset-author --no-edit
+  178  git push --force-with-lease origin main
+  179  git checkout CR103
+  180  git commit --amend --reset-author --no-edit
+  181  git push --force-with-lease origin CR103
+  182  git clone https://github.com/a00046034-eng/devsopsProj.git
+  183  git clone https://github.com/a00046034-eng/-devsopsProj.git
+  184  cd -- -devsopsProj
+  185  cat > count1.sh <<'EOF'
+  186  #!/bin/bash
+  187  echo 1
+  188  bash count2.sh
+  189  EOF
+  190  for i in $(seq 2 10); do   echo '#!/bin/bash' > count${i}.sh;   echo "echo $i" >> count${i}.sh;   if [ "$i" -lt 10 ]; then     echo "bash count$((i+1)).sh" >> count${i}.sh;   fi; done
+  191  bash count1.sh
+  192  git add .
+  193  git commit -m "Created 10 count scripts"
+  194  git push -u origin main
+  195  gh auth login
+  196  git push -u origin main
+  197  sed -i 's/echo 10/echo TEN/' count10.sh
+  198  bash count1.sh
+  199  git add count10.sh
+  200  git commit -m "Fixes #12: Change count10 output to TEN"
+  201  git push origin main
+  202  git clone git@github.com:pearse1104/A00046034.git
+  203  cd A00046034
+  204  echo "Hello DevOps CA1" > hello.txt
+  205  ls
+  206  git add hello.txt
+  207  git commit -m "Add hello.txt for DevOps CA1"
+  208  git push origin main
+  209  ls -la ~/.ssh
+  210  cat ~/.ssh/id_ed25519.pub
+  211  cat ~/.ssh/id_rsa.pub
+  212  cd ~
+  213  mkdir v1
+  214  cd v1
+  215  git clone https://github.com/a00046034-eng/-devsopsProj.git
+  216  cd -devsopsProj
+  217  git checkout -b ONE-V1
+  218  cd ./-devsopsProj
+  219  git checkout -b ONE-V1
+  220  nano count1.sh
+  221  git add count1.sh
+  222  git commit -m "Change count1 output to ONE(1)"
+  223  git push -u origin ONE-V1
+  224  cd ~
+  225  mkdir v2
+  226  cd v2
+  227  git clone https://github.com/a00046034-eng/-devsopsProj.git
+  228  cd ./-devsopsProj
+  229  git checkout -b ONE-V2
+  230  nano count1.sh
+  231  git add count1.sh
+  232  git commit -m "Change count1 output to 1(ONE)"
+  233  git push -u origin ONE-V2
+  234  cd ~
+  235  mkdir mergeTest
+  236  cd mergeTest
+  237  git clone https://github.com/a00046034-eng/-devsopsProj.git
+  238  cd ./-devsopsProj
+  239  git merge origin/ONE-V1
+  240  git merge origin/ONE-V2
+  241  nano count1.sh
+  242  git add count1.sh
+  243  git commit -m "Resolve merge conflict using ONE-V1 version"
+  244  git push origin main
+  245  cd ~
+  246  mkdir v1-2
+  247  cd v1-2
+  248  git clone https://github.com/a00046034-eng/-devsopsProj.git
+  249  cd ./-devsopsProj
+  250  git checkout -b TWO-V1
+  251  nano count2.sh
+  252  git add count2.sh
+  253  git commit -m "Change count2 output to TWO(2)"
+  254  git push -u origin TWO-V1
+  255  cd ~
+  256  mkdir v2-2
+  257  cd v2-2
+  258  git clone https://github.com/a00046034-eng/-devsopsProj.git
+  259  cd ./-devsopsProj
+  260  git checkout -b TWO-V2
+  261  nano count2.sh
+  262  git add count2.sh
+  263  git commit -m "Change count2 output to 2(TWO)"
+  264  git push -u origin TWO-V2
+  265  git --version
+  266  mkdir ca1-practice
+  267  cd ca1-practice
+  268  git init
+  269  git branch -m main
+  270  git status
+  271  echo "DevOps CA1 Practice" > README.md
+  272  git add README.md
+  273  git status
+  274  git commit -m "Initial commit"
+  275  ls
+  276  cd ca1-practice
+  277  git branch ca1-practice
+  278  git branch
+  279  git switch -c feature-login
+  280  git push -u orgin feature-login
+  281  git push -u origin feature-login
+  282  git remote -v
+  283  git remote add origin git@github.com:a00046034-eng/ca1-practice.git
+  284  git remote -v
+  285  ssh -T git@github.com
+  286  git push -u origin feature-login
+  287  git add login.txt
+  288  echo "Login feature in progress" > login.txt
+  289  Is
+  290  Ls
+  291  ls
+  292  git status
+  293  git add login.txt
+  294  git status
+  295  git commit -m "Added login feature"
+  296  git clone git@github.com:pearse1104/CA1-CLOUD
+  297  ls
+  298  nano user.sh
+  299  cat user.sh
+  300  git remote -v
+  301  cat CA1-CLOUD
+  302  nano CA1-CLOUD
+  303  ls CA1-CLOUD
+  304  bash user.sh
+  305  user.sh
+  306  gh repo view
+  307  gh auth login
+  308  bash user.sh
+  309  run user.sh
+  310  user.sh
+  311  cat CA1-CLOUD
+  312  gh repo view
+  313  git init
+  314  git branch -m user.sh
+  315  git init user.sh
+  316  git init main
+  317  git init CA1-CLOUD
+  318  Bash user.sh
+  319  touch user.sh
+  320  touch user.sh.txt
+  321  ls
+  322  cd/CA1-CLOUD
+  323  cd/pearse1104/CA1-CLOUD
+  324  git init git clone git@github.com:pearse1104/CA1-CLOUD
+  325  git push orgin main
+  326  git add CA1-CLOUD
+  327  cd ~
+  328  git clone https://github.com/pearse1104/CA1-CLOUD.git
+  329  cd CA1-CLOUD
+  330  ls
+  331  bash user.sh
+  332  ls
+  333  rm -rf .git
+  334  git init
+  335  git branch -M main
+  336  git add user.sh myID.txt
+  337  git commit -m "Initial commit"
+  338  git remote add origin https://github.com/a00046034-eng/devopsCA1cloud.git
+  339  git push -u origin main
+  340  cd ~
+  341  git clone https://github.com/pearse1104/a00046034.git
+  342  cd ~/CA1-CLOUD
+  343  git log -1 --format=fuller
+  344  stat user.sh myID.txt
+  345  cd ~/ca1-practice
+  346  git log --format=fuller
+  347  cd ~/ca1-practice
+  348  git branch backup-feature-login
+  349  git commit --amend --no-edit --date="2026-11-05 10:30:00 +0000"
+  350  git log -1 --format=fuller
+  351  cd ~/ca1-practice
+  352  git branch backup-before-date-change
+  353  GIT_COMMITTER_DATE="2026-11-05 10:30:00 +0000" git commit --amend --no-edit
+  354  $ git log --format=fuller
+  355  git log --format=fuller
+  356  git log -1 --format=fuller
+  357  cd ~/ca1-practice
+  358  git branch backup-original-history
+  359  git rebase -i --root
+  360  GIT_COMMITTER_DATE="2026-11-05 10:30:00 +0000" git commit --amend --no-edit --date="2026-11-05 10:30:00 +0000"
+  361  git rebase --continue
+  362  git log --format=fuller
+  363  cd ~/ca1-practice
+  364  git reset --hard HEAD~1
+  365  git log --format=fuller
+  366  cd ~/ca1-practice
+  367  git rebase -i --root
+  368  GIT_COMMITTER_DATE="2026-11-06 11:18:00 +0000" git commit --amend --no-edit --date="2026-11-06 11:18:00 +0000"
+  369  git rebase --continue
+  370  git log --format=fuller
+  371  git remote -v
+  372  git branch -avv
+  373  git log --format=fuller
+  374  cd CA1-CLOUD
+  375  cd ~/CA1-CLOUD
+  376  git status
+  377  git log --format=fuller
+  378  git branch -avv
+  379  git rebase -i --root
+  380  GIT_COMMITTER_DATE="2026-11-06 11:18:00 +0000" git commit --amend --no-edit --date="2026-11-06 11:18:00 +0000"
+  381  git rebase --continue
+  382  git log --format=fuller
+  383  git fetch origin
+  384  git log origin/main -1 --format=fuller
+  385  gh auth status
+  386  gh repo create lab9 --public --clone
+  387  cd lab9
+  388  gh label create "EPIC" --color "7057ff" --description "Main project tasks"
+  389  gh issue create --title "do lab9" --body "Complete Lab 9 using GitHub Actions for continuous integration." --label "EPIC"
+  390  gh issue create --title "create validate-data script" --body "Create a script to validate name and mobile number lengths." --label "enhancement" --assignee "@me"
+  391  nano validate-data.sh
+  392  chmod +x validate-data.sh
+  393  ./validate-data.sh "Alexia" "0871234567"
+  394  ./validate-data.sh "AlexiaKatambayLong" "0871234567"
+  395  ./validate-data.sh "Alexia" "08712345678"
+  396  gh issue create --title "create yaml test script" --body "Create a GitHub Actions workflow called basictests.yml to automatically run three validation tests." --label "enhancement" --assignee "@me"
+  397  mkdir -p .github/workflows
+  398  nano .github/workflows/basictests.yml
+  399  mkdir -p .github/workflows
+  400  nano .github/workflows/basictests.yml
+  401  ls -R .github
+  402  ls -l validate-data.sh
+  403  git add validate-data.sh .github/workflows/basictests.yml
+  404  git commit -m "Add validation script and GitHub Actions tests"
+  405  git branch -M main
+  406  git push -u origin main
+  407  gh issue close 2
+  408  gh issue close 3
+  409  gh issue create --title "create lab9 project view" --body "Create a GitHub Project called lab9 with one table view containing LABEL, TITLE and ASSIGNEE columns." --label "enhancement" --assignee "@me"
+  410  gh issue close 4
+  411  git switch -c test
+  412  git branch --show-current
+  413  nano validate-data.sh
+  414  cat validate-data.sh
+  415  nano validate-data.sh
+  416  ./validate-data.sh "Alexia" "0871234567"
+  417  ./validate-data.sh "" "0871234567"
+  418  ./validate-data.sh "Alexia" ""
+  419  git add validate-data.sh
+  420  git commit -m "Improve validation for empty inputs"
+  421  git push -u origin test
+  422  gh issue close 1
+  423  gh issue list --state all
+  424  git switch test
+  425  git pull origin main
+  426  nano validate-data.sh
+  427  ./validate-data.sh "Alexia" "0871234567"
+  428  ./validate-data.sh "AlexiaKatambayLong" "0871234567"
+  429  ./validate-data.sh "Alexia" "08712345678"
+  430  git branch --show-current
+  431  cat .github/workflows/basictests.yml
+  432  nano .github/workflows/basictests.yml
+  433  git branch --show-current
+  434  git add validate-data.sh .github/workflows/basictests.yml
+  435  git commit -m "Update validation limit and test branch workflow"
+  436  git push -u origin test
+  437  gh issue create --title "create test branch" --body "Create the test branch, increase the maximum name length to 20 characters, and configure GitHub Actions for both main and test." --label "enhancement" --assignee "@me"
+  438  history > history.txt
+  439  nano history.txt
+  440  history | grep -E 'gh auth|gh repo create lab9|cd lab9|gh label|gh issue|nano validate-data|chmod.*validate-data|validate-data.sh|git |basictests.yml|history' > history.txt
+  441  nano history.txt
+  442  history | awk '/gh repo create lab9/ {found=1} found {print}' > history.txt
+  443  nano history.txt
+  444  git branch --show-current
+  445  git add history.txt
+  446  git commit -m "Add Lab 9 command history"
+  447  git push origin test
+  448  gh issue list --state open
+  449  gh issue close 6
+  450  gh issue list --state open
+  451  tar xvf doc.tar
+  452  ls
+  453  cd docker-bash
+  454  ls
+  455  docker build -t bash .
+  456  docker run -t bash
+  457  cd ~/docker-your-bash
+  458  nano dockerfile
+  459  docker build -t ur-bash .
+  460  docker run -t ur-bash
+  461  docker images
+  462  cd ~/docker-py2test
+  463  ls
+  464  docker build -t py2test .
+  465  docker run -t py2test
+  466  cd ~/docker-py3test
+  467  ls
+  468  nano dockerfile
+  469  docker build -t py3test .
+  470  docker run -t py3test
+  471  docker ps -a
+  472  docker images
+  473  docker run -it --name lab-ubuntu ubuntu bash
+  474  docker run -it --name lab-debian debian bash
+  475  docker ps
+  476  docker start lab-debian
+  477  docker ps
+  478  docker exec -it lab-ubuntu bash
+  479  docker exec -it lab-fedora bash
+  480  docker exec -it lab-debian bash
+  481  docker exec -it lab-ubuntu bash
+  482  ping -c 4 172.17.0.2
+  483  ping -c 4 172.17.0.4
+  484  exit
+  485  docker start -ai lab-ubuntu
+  486  git clone pearse1104/DevOps
+  487  cd pearse1104/DevOpsCA2q1
+  488  mv cicd.yml .github/workflows/
+  489  name: Deploy Pages
+  490  on:
+  491  permissions:
+  492  jobs:
+  493  git add . && git commit -m "Configure Pages workflow" && git push -u origin main
+  494  printf '\n' >> index.html
+  495  git add index.html && git commit -m "Test Pages deployment" && git push
+  496  git remote add origin https://github.com/a00046034-eng/DevOpsCA2q1.git
+  497  git branch -M main
+  498  git push -u origin main
+  499  git clone "https://github.com/pearse1104/$repo.git"
+  500  git clone "https://github.com/pearse1104/DevOpsCA2q1.git"
+  501  mv cicd.yml .github/workflows/
+  502  name: Deploy Pages
+  503  on:
+  504  permissions:
+  505  jobs:
+  506  git add . && git commit -m "Configure Pages workflow" && git push -u origin main
+  507  printf '\n' >> index.html
+  508  git add index.html && git commit -m "Test Pages deployment" && git push
+  509  mv bash-ci.yml .github/workflows/
+  510  bash -n hello.sh
+  511  git switch -c BASH-CI
+  512  sed -i 's/branches: \[main\]/branches: [BASH-CI]/' .github/workflows/bash-ci.yml
+  513  printf '\n# Branch CI test\n' >> hello.sh
+  514  git add . && git commit -m "Run Bash CI on BASH-CI" && git push -u origin BASH-CI
+  515  git switch -c BASH-CI
+  516  sed -i 's/branches: \[main\]/branches: [BASH-CI]/' .github/workflows/bash-ci.yml
+  517  printf '\n# Branch CI test\n' >> hello.sh
+  518* mv cicd.yml .github/workflows/
+name: Deploy Pages
+on:
+  push:
+    branches: [main]
+    paths: [index.html]
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: github-pages
+    steps:
+      - uses: actions/checkout@v4
+      - run: mkdir site && cp index.html site/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - uses: actions/deploy-pages@v4
+git add . && git commit -m "Configure Pages workflow" && git push -u origin main
+printf '\n' >> index.html
+git add index.html && git commit -m "Test Pages deployment" && git push
+ 
+  519  printf '\n# Branch CI test\n' >> hello.sh
+  520  mv cicd.yml .github/workflows/
+  521  name: Deploy Pages
+  522  on:
+  523  permissions:
+  524  jobs:
+  525  git add . && git commit -m "Configure Pages workflow" && git push -u origin main
+  526  printf '\n' >> index.html
+  527  $ mv cicd.yml .github/workflows/
+  528  name: Deploy Pages
+  529  on:
+  530  permissions:
+  531  jobs:
+  532  git add . && git commit -m "Configure Pages workflow" && git push -u origin main
+  533  printf '\n' >> index.html
+  534  git push cicd.yml
+  535  git status
+  536  git push 
+  537  git switch -c BASH-CI
+  538  sed -i 's/branches: \[main\]/branches: [BASH-CI]/' .github/workflows/bash-ci.yml
+  539  printf '\n# Branch CI test\n' >> hello.sh
+  540  git add . && git commit -m "Run Bash CI on BASH-CI" && git push -u origin BASH-CI
+  541  cd DevOpsCA2q1
+  542  git clone "https://github.com/pearse1104/DevOpsCA2q1.git"
+  543  name: Deploy Pages
+  544  on:
+  545  permissions:
+  546  jobs:
+  547  git add . && git commit -m "Configure Pages workflow" && git push -u origin main
+  548  printf '\n' >> index.html
+  549  git add index.html && git commit -m "Test Pages deployment" && git push
+  550  git add . && git commit -m "Configure Pages workflow" && git push -u origin main
+  551  git push cicd.yml
+  552  a00046034@cloudshell:~/DevOpsCA2q1$  mv cicd.yml .github/workflows/
+  553  name: Deploy Pages
+  554  on:
+  555  permissions:
+  556  jobs:
+  557  git add . && git commit -m "Configure Pages workflow" && git push -u origin main
+  558  printf '\n' >> index.html
+  559  git add index.html && git commit -m "Test Pages deployment" && git push
+  560  git clone "https://github.com/a00046034-eng/DevOpsCA2q1
+"
+  561  cd DevOpsCA2q1
+  562  mv cicd.yml .github/workflows/
+  563  name: Deploy Pages
+  564  on:
+  565  permissions:
+  566  jobs:
+  567  git add . && git commit -m "Configure Pages workflow" && git push -u origin main
+  568  printf '\n' >> index.html
+  569  git add index.html && git commit -m "Test Pages deployment" && git push
+  570  00046034@cloudshell:~/DevOpsCA2q1$ cd DevOpsCA2q1
+  571  a00046034@cloudshell:~/DevOpsCA2q1/DevOpsCA2q1$ mv cicd.yml .github/workflows/
+  572  name: Deploy Pages
+  573  on:
+  574  permissions:
+  575  jobs:
+  576  git add . && git commit -m "Configure Pages workflow" && git push -u origin main
+  577  printf '\n' >> index.html
+  578  git add index.html && git commit -m "Test Pages deployment" && git push
+  579  mv: cannot move 'cicd.yml' to '.github/workflows/': No such file or directory
+  580  -bash: name:: command not found
+  581  -bash: on:: command not found
+  582  -bash: push:: command not found
+  583  -bash: branches:: command not found
+  584  -bash: paths:: command not found
+  585  -bash: permissions:: command not found
+  586  -bash: contents:: command not found
+  587  -bash: pages:: command not found
+  588  -bash: id-token:: command not found
+  589  -bash: jobs:: command not found
+  590  -bash: deploy:: command not found
+  591  -bash: runs-on:: command not found
+  592  -bash: environment:: command not found
+  593  -bash: steps:: command not found
+  594  -bash: -: command not found
+  595  -bash: with:: command not found
+  596  -bash: path:: command not found
+  597  -bash: -: command not found
+  598  On branch main
+  599  Your branch is up to date with 'origin/main'.
+  600  nothing to commit, working tree clean
+  601  [main 05e7d8f] Test Pages deployment
+  602  remote: Permission to pearse1104/DevOpsCA2q1.git denied to a00046034-eng.
+  603  fatal: unable to access 'https://github.com/pearse1104/DevOpsCA2q1.git/': The requested URL returned error: 403
+  604  a00046034@cloudshell:~/DevOpsCA2q1/DevOpsCA2q1$ 
+  605  cd ~/DevOpsCA2q1/DevOpsCA2q1
+  606  git remote set-url origin https://github.com/a00046034-eng/DevOpsCA2q1.git
+  607  git remote -v
+  608  git push -u origin main
+  609  git pull --no-rebase --allow-unrelated-histories --no-edit origin main && git push -u origin main
+  610  git ls-files .github/workflows/cicd.yml
+  611  printf '\n' >> index.html
+  612  git add index.html
+  613  git commit -m "Test Pages deployment"
+  614  git push
+  615  whoami > Me.txt
+  616  history > History.txt
+  617  git add Me.txt History.txt
+  618  git commit -m "Add Q1 evidence"
+  619  git push
+  620  cd ~
+  621  git clone https://github.com/pearse1104/DevOpsCA2q2.git
+  622  cd DevOpsCA2q2
+  623  git branch -M main
+  624  git remote set-url origin https://github.com/a00046034-eng/DevOpsCA2q2.git
+  625  mkdir -p .github/workflows
+  626  mv bash-ci.yml .github/workflows/bash-ci.yml
+  627  bash -n hello.sh
+  628  nl -ba hello.sh
+  629  {
+  cat <<'YAML'
+name: Bash CI
+on:
+  push:
+    branches: [main]
+    paths: [hello.sh]
+YAML
+   sed -n '/^jobs:/,$p' .github/workflows/bash-ci.yml; } > /tmp/q2-bash-ci.yml
+  630  mv /tmp/q2-bash-ci.yml .github/workflows/bash-ci.yml
+  631  git add -A
+  632  git commit -m "Configure Bash CI and fix hello.sh"
+  633  git push -u origin main
+  634  git clone "https://github.com/pearse1104/DevOpsCA2q2.git"
+  635  {
+  cat <<'YAML'
+name: Bash CI
+on:
+  push:
+    branches: [main]
+    paths: [hello.sh]
+YAML
+   sed -n '/^jobs:/,$p' .github/workflows/bash-ci.yml; } > /tmp/q2-bash-ci.yml
+  636  mv /tmp/q2-bash-ci.yml .github/workflows/bash-ci.yml
+  637  git add -A
+  638  git commit -m "Configure Bash CI and fix hello.sh"
+  639  git push -u origin main
+  640  printf '\n' >> index.html
+  641  git add index.html
+  642  git commit -m "Verify HTML changes skip Bash CI"
+  643  git push
+  644  printf '\n# Test Bash CI on main\n' >> hello.sh
+  645  git add hello.sh
+  646  git commit -m "Test Bash CI on main"
+  647  git push
+  648  git rm --cached DevOpsCA2q2
+  649  git commit -m "Remove nested repo entry"
+  650  git push
+  651  git ls-files .github/workflows/bash-ci.yml
+  652  find . -name bash-ci.yml
+  653  bash -n hello.sh
+  654  git switch -c BASH-CI
+  655  sed -i 's/branches: \[main\]/branches: [BASH-CI]/' .github/workflows/bash-ci.yml
+  656  printf '\n# Test CI on BASH-CI\n' >> hello.sh
+  657  git add .github/workflows/bash-ci.yml hello.sh
+  658  git commit -m "Run Bash CI on BASH-CI"
+  659  git push -u origin BASH-CI
+  660  git switch main && git pull --ff-only
+  661  whoami > Me.txt
+  662  history > History.txt
